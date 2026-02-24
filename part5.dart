@@ -88,12 +88,13 @@ void main() {
     ),
   ];
 
+
   todos = addTodo(todos, "Buy coffee", Category.personal, Priority.low);
   print("After add: ${todos.length} todos");
 
   todos = toggleTodo(todos, todos.first.id);
-  print("First todo done: ${todos.first.isDone}");
+  print("First Todo Tone: ${todos.first.isDone}");
 
   todos = deleteTodo(todos, todos.last.id);
-  print("After delete: ${todos.length} todos");
+  print("After Delete: ${todos.length} todos");
 }
